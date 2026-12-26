@@ -15,7 +15,7 @@ API REST desarrollada con Spring Boot para gestionar recetas, categorías e ingr
 Requisitos: JDK 25.
 
 ```bash
-git clone <(https://github.com/perezacmar25-cpu/GestionRecetas.git)>
+git clone https://github.com/marioperezacosta-dev/GestionRecetas.git
 cd GestionRecetas
 ./mvnw spring-boot:run
 ```
@@ -100,8 +100,8 @@ Consola: `http://localhost:8080/h2-console`
 
 ## Colecciones de Postman
 
-En la carpeta `postman/` hay una colección por recurso (categorías, ingredientes y recetas) y un archivo de entorno.
+En la carpeta `Postman/` hay una colección por recurso (categorías, ingredientes y recetas).
 
-1. Importar los cuatro archivos en Postman.
-2. Seleccionar el entorno de la colección.
+1. Importar los tres archivos en Postman.
+2. Crear un entorno con la variable `baseUrl` (`http://localhost:8080`) y seleccionarlo.
 3. Con la aplicación en marcha, ejecutar las colecciones en este orden: categorías, ingredientes y recetas.
